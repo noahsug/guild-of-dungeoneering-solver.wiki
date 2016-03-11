@@ -21,4 +21,4 @@
 * Dwarf Magnate
 * Dwarf Mecha
 
-**All Battles Scares**
+**All Battles Scars**
